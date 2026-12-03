@@ -7,7 +7,7 @@ En la vida real, revisar manualmente millones de movimientos bancarios es imposi
 Configurar un entorno aislado de trabajo en Visual Studio Code para la práctica u3-p9-ml-img-0777.
 Comprender cómo el Aprendizaje Semisupervisado (Self-Training) utiliza pocos datos etiquetados para "auto-etiquetar" grandes volúmenes de datos desconocidos.
 Implementar un detector funcional de fraude financiero desde cero usando scikit-learn.
-
+![alt text](image-4.png)
 # Paso 1: Simulación del Dataset Bancario (Etiquetado vs. No Etiquetado)
 ![alt text](image.png)
 # Paso 2: Resultados tras el autoentrenamiento
